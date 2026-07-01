@@ -1,0 +1,16 @@
+{
+  "name": "urbankey-properties",
+  "version": "1.0.0",
+  "description": "Futuristic Volumetric House Brokering and Real Estate Portal",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "firebase:serve": "firebase serve --only hosting",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}

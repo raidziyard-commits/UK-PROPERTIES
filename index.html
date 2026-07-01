@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URBANKEY PROPERTIES | Luxury Real Estate</title>
+  <!-- Google Fonts: Playfair Display for elegant luxury headings, Inter for clean copy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="prestige-style.css">
+</head>
+<body class="prestige-theme">
+
+  <!-- Luxury Navbar -->
+  <header class="luxury-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-symbol">⚜</span>
+        <span class="logo-text">URBANKEY <span class="accent-gold">PROPERTIES</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#estates" class="nav-link active">THE ESTATES</a>
+        <a href="#about" class="nav-link">OUR STORY</a>
+        <a href="tel:+94762033062" class="nav-link contact-number">CALL: +94762033062</a>
+        <button class="nav-link-btn" id="btn-admin-nav">ADMIN PORTAL</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Left Sidebar (Category Navigation Trigger) -->
+  <aside class="sidebar-dock glass-sidebar">
+    <div class="sidebar-inner">
+      <div class="sidebar-decoration">
+        <span class="line-decor"></span>
+        <span class="text-decor">ELITE SELECT</span>
+      </div>
+      <button class="btn-sidebar-trigger" id="btn-category-trigger">
+        <span class="trigger-icon">≡</span>
+        <span class="trigger-label">CATEGORIES</span>
+      </button>
+      <div class="sidebar-socials">
+        <a href="https://wa.me/94762033062" target="_blank" class="social-icon">WA</a>
+        <a href="tel:+94762033062" class="social-icon">PH</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sliding Categories Drawer Overlay -->
+  <div class="drawer-overlay" id="category-drawer-overlay">
+    <div class="drawer-container glass-card">
+      <button class="drawer-close" id="btn-close-drawer">×</button>
+      <div class="drawer-header">
+        <span class="drawer-tag">PORTFOLIO COLLECTION</span>
+        <h2>ESTATE CATEGORIES</h2>
+      </div>
+      <div class="drawer-menu">
+        <a href="#estates" class="drawer-item" data-type="suburban">
+          <span class="num">01 //</span> SUBURBAN ESTATES
+        </a>
+        <a href="#estates" class="drawer-item" data-type="penthouse">
+          <span class="num">02 //</span> METROPOLITAN PENTHOUSES
+        </a>
+        <a href="#estates" class="drawer-item" data-type="villa">
+          <span class="num">03 //</span> BEACHFRONT VILLAS
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main class="prestige-main">
+    
+    <!-- Hero Section: Split Grid Architecture -->
+    <section class="hero-split-section">
+      <div class="split-grid-container" id="split-grid">
+        
+        <!-- Panel 1: Suburban Family Home -->
+        <div class="split-panel active" style="--panel-index: 0;" data-property="suburban">
+          <div class="panel-bg" style="background-image: url('assets/suburban_home.png');"></div>
+          <div class="panel-gradient"></div>
+          <div class="panel-hud">
+            <span class="panel-coords">LOC: COLOMBO HARBOR</span>
+            <h3 class="panel-name">The Oakridge Estate</h3>
+            <p class="panel-summary">Warm organic materials meet clean geometric concrete structures, blending seamlessly with native woodland grounds.</p>
+            <div class="panel-meta">
+              <span class="meta-tag">Suburban Family</span>
+              <span class="meta-tag">LKR 42,000,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Sleek Urban Penthouse -->
+        <div class="split-panel" style="--panel-index: 1;" data-property="penthouse">
+          <div class="panel-bg" style="background-image: url('assets/urban_penthouse.png');"></div>
+          <div class="panel-gradient"></div>
+          <div class="panel-hud">
+            <span class="panel-coords">LOC: MOUNT LAVINIA</span>
+            <h3 class="panel-name">Aether Penthouse Suite</h3>
+            <p class="panel-summary">Sleek multi-level glass ceilings hanging above the city line, boasting bespoke gold finishes and panoramic metropolitan terraces.</p>
+            <div class="panel-meta">
+              <span class="meta-tag">Urban Penthouse</span>
+              <span class="meta-tag">LKR 85,000,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Beachfront Villa -->
+        <div class="split-panel" style="--panel-index: 2;" data-property="villa">
+          <div class="panel-bg" style="background-image: url('assets/beachfront_villa.png');"></div>
+          <div class="panel-gradient"></div>
+          <div class="panel-hud">
+            <span class="panel-coords">LOC: GALLE BAY</span>
+            <h3 class="panel-name">The Miramar Horizon</h3>
+            <p class="panel-summary">Modern oceanfront sanctuaries featuring zero-edge infinity pools, bleached limestone architecture, and expansive glass portals.</p>
+            <div class="panel-meta">
+              <span class="meta-tag">Beachfront Villa</span>
+              <span class="meta-tag">LKR 128,000,000</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Central Floating Search Bar -->
+      <div class="search-bar-anchor">
+        <div class="floating-search-console glass-search-bar">
+          <form id="search-filter-form" class="search-form">
+            
+            <div class="filter-segment buy-rent-toggle">
+              <label class="toggle-option active">
+                <input type="radio" name="transaction-type" value="buy" checked>
+                <span>BUY</span>
+              </label>
+              <label class="toggle-option">
+                <input type="radio" name="transaction-type" value="rent">
+                <span>RENT</span>
+              </label>
+            </div>
+            
+            <div class="filter-divider"></div>
+
+            <div class="filter-segment">
+              <label class="filter-label">PROPERTY TYPE</label>
+              <select class="filter-select" id="search-type">
+                <option value="all">Property Type (All)</option>
+                <option value="suburban">Suburban Family Home</option>
+                <option value="penthouse">Urban Penthouse</option>
+                <option value="villa">Beachfront Villa</option>
+              </select>
+            </div>
+
+            <div class="filter-divider"></div>
+
+            <div class="filter-segment">
+              <label class="filter-label">LOCATION</label>
+              <input type="text" class="filter-input" id="search-location" placeholder="Search Location...">
+            </div>
+
+            <div class="filter-divider"></div>
+
+            <div class="filter-segment">
+              <label class="filter-label">PRICE RANGE</label>
+              <select class="filter-select" id="search-price">
+                <option value="all">Price Range (All)</option>
+                <option value="low">Under 50M LKR</option>
+                <option value="med">50M LKR - 100M LKR</option>
+                <option value="high">Above 100M LKR</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-search">
+              <span>🔍</span> SEARCH
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: FEATURED LISTINGS CATALOG -->
+    <section class="estates-section" id="estates">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">CURATED SELECTION</span>
+          <h2>THE PRESTIGE SIGNATURE COLLECTION</h2>
+          <p>Explore our active portfolio of premium, globally recognized luxury estates.</p>
+        </div>
+        
+        <div class="listings-grid" id="listings-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: OUR STORY (Teaser) -->
+    <section class="story-section" id="about">
+      <div class="story-container">
+        <div class="story-text">
+          <span class="story-tag">URBANKEY VALUES</span>
+          <h2>Redefining Prime Ownership</h2>
+          <p>URBANKEY PROPERTIES operates as an elite boutique brokerage, coordinating exclusive property portfolios across global metropolitan nodes and coastal locations. Our commitment centers on absolute geometric design elegance, geometric spaces integrity, and premium personal services.</p>
+          <a href="https://wa.me/94762033062" target="_blank" class="btn-story-wa">
+            CONNECT ON WHATSAPP <span>→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: ADMIN PORTAL CONSOLE (Visible only when unlocked) -->
+    <section class="admin-dashboard-section" id="admin-dashboard-section">
+      <div class="section-container">
+        <div class="admin-header-bar">
+          <div class="title-group">
+            <span class="admin-tag">SECURE LEDGER INTERFACE</span>
+            <h2>ADMIN OPERATOR CONSOLE</h2>
+          </div>
+          <button class="btn-lock-terminal" id="btn-lock-terminal">LOCK TERMINAL</button>
+        </div>
+
+        <div class="admin-grid">
+          <!-- Left: Ingestion Form -->
+          <div class="admin-card form-card">
+            <h3>INGEST PROPERTY RECORD</h3>
+            <form id="prestige-admin-form" class="admin-form">
+              <input type="hidden" id="edit-index" value="-1">
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="p-name" class="form-label">PROPERTY NAME</label>
+                  <input type="text" id="p-name" required class="form-input-box" placeholder="e.g., VORTEX HEIGHTS">
+                </div>
+                <div class="form-group">
+                  <label for="p-price" class="form-label">VALUATION (Sri Lankan Rs.)</label>
+                  <input type="number" id="p-price" required class="form-input-box" placeholder="e.g., 55,000,000">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="p-location" class="form-label">LOCATION CITY/BAY</label>
+                  <input type="text" id="p-location" required class="form-input-box" placeholder="e.g., COLOMBO">
+                </div>
+              </div>
+
+              <!-- File Upload and URL Toggle -->
+              <div class="form-group image-ingest-group">
+                <label class="form-label">IMAGE ACQUISITION</label>
+                <div class="image-source-radio-toggles">
+                  <label class="radio-label">
+                    <input type="radio" name="p-img-src" value="file" checked id="p-src-file">
+                    <span class="radio-button-styled">LOCAL COMPUTER</span>
+                  </label>
+                  <label class="radio-label">
+                    <input type="radio" name="p-img-src" value="url" id="p-src-url">
+                    <span class="radio-button-styled">INTERNET URL</span>
+                  </label>
+                </div>
+
+                <!-- Local upload drop box -->
+                <div id="p-file-zone" class="p-dropzone">
+                  <input type="file" id="p-image-file" accept="image/*" capture="environment" class="file-box-hidden">
+                  <div class="drop-prompt">
+                    <span class="icon">⇪</span>
+                    <p>DRAG & DROP IMAGE OR <span class="browse" id="browse-trigger">BROWSE</span></p>
+                  </div>
+                  <div id="p-file-indicator" class="file-loaded-indicator-hidden">
+                    <span class="file-indicator-name">Selected file.png</span>
+                    <button type="button" class="btn-clear-loaded-file" id="btn-clear-loaded-file">×</button>
+                  </div>
+                </div>
+
+                <!-- Internet url box -->
+                <div id="p-url-zone" class="p-url-input-hidden">
+                  <input type="url" id="p-image-url" class="form-input-box" placeholder="https://source.unsplash.com/.../villa.jpg">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="p-desc" class="form-label">DESCRIPTION SUMMARY</label>
+                <textarea id="p-desc" required class="form-textarea-box" rows="3" placeholder="Describe layout features, building materials, and grounds..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-submit-listing" id="btn-submit-listing">COMPILE DATA RECORD</button>
+                <button type="button" class="btn-reset-listing" id="btn-reset-listing">RESET FORM</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Directory Ledger Table -->
+          <div class="admin-card list-card">
+            <h3>ACTIVE DIRECTORY LEDGER</h3>
+            <div class="table-scroll-container">
+              <table class="ledger-table">
+                <thead>
+                  <tr>
+                    <th>THUMBNAIL</th>
+                    <th>RECORD DETAILS</th>
+                    <th>VALUATION</th>
+                    <th>OPERATIONS</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-ledger-tbody">
+                  <!-- Populated dynamically by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ADMIN PASSCODE AUTHENTICATION MODAL -->
+  <div class="modal-overlay" id="admin-auth-modal">
+    <div class="modal-container glass-card auth-container">
+      <button class="modal-close" id="btn-close-auth">×</button>
+      <div class="modal-header">
+        <span class="modal-tag">OPERATOR AUTHENTICATION REQUIRED</span>
+        <h2 class="modal-title">ADMIN CONTROL GATEWAY</h2>
+      </div>
+      <form id="admin-auth-form" class="prestige-form">
+        <div class="form-group">
+          <label for="admin-passcode" class="prestige-label">ENTER ACCESS PASSCODE</label>
+          <input type="password" id="admin-passcode" required class="prestige-input" placeholder="••••••••" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn-prestige-submit">AUTHENTICATE TERMINAL</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP CONNECTOR WIDGET -->
+  <div class="floating-whatsapp-widget">
+    <a href="https://wa.me/94762033062?text=Hello%20UrbanKey%20Properties,%20I'm%20interested%20in%20your%20luxury%20listings." target="_blank" class="whatsapp-bubble" id="whatsapp-link">
+      <div class="whatsapp-icon">
+        <!-- SVG WhatsApp representation -->
+        <svg viewBox="0 0 24 24" width="24" height="24">
+          <path fill="currentColor" d="M12.012 2c-5.506 0-9.988 4.482-9.988 9.988 0 1.76.459 3.474 1.33 5.011L2 22l5.127-1.345c1.479.807 3.144 1.233 4.885 1.233 5.507 0 9.988-4.482 9.988-9.988C22 6.482 17.519 2 12.012 2zm6.275 14.153c-.275.775-1.353 1.5-1.85 1.625-.463.113-1.063.2-3.063-.625-2.563-1.05-4.213-3.663-4.338-3.825-.125-.163-1.075-1.425-1.075-2.725 0-1.3.675-1.938.913-2.2.238-.263.525-.325.7-.325.175 0 .35.013.5.025.163.013.375-.063.588.45.225.538.775 1.888.85 2.038.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.313.388-.45.525-.15.15-.313.313-.138.613.175.3 1.05 1.725 2.25 2.8.963.85 1.775 1.125 2.075 1.275.3.15.475.125.65-.075.175-.2 1.05-1.225 1.2-1.425.15-.2.3-.163.5-.088.2.075 1.275.6 1.488.713.213.113.35.163.4.25.05.088.05.525-.225 1.3z"/>
+        </svg>
+      </div>
+      <span class="whatsapp-text">Chat on WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Foot-note / Corporate Details -->
+  <footer class="corporate-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-symbol">⚜</span>
+        <h3>URBANKEY PROPERTIES</h3>
+        <p>Curating exceptional living grids globally.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>COMMUNICATION NODES</h4>
+        <p>Advisory Line: <a href="tel:+94762033062">+94762033062</a></p>
+        <p>Direct Portal: <a href="https://wa.me/94762033062" target="_blank">Connect via WhatsApp</a></p>
+        <p>Availability: 24/7 Global Client Services</p>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 URBANKEY PROPERTIES. All rights reserved. Registered brokerage portal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="prestige-app.js"></script>
+</body>
+</html>
